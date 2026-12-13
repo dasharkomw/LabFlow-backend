@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: test
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bloodapp
+    username: postgres
+    password: postpass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
